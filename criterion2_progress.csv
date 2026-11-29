@@ -22,6 +22,7 @@ universe_id,date,chain,chain_id,coverage_status,coverage_method,start_height,end
 190892289baf1e61,2026-11-25,cosmoshub,cosmoshub-4,indexed_complete,complete_index_query_not_block_scan,34034144,34049478,15335,513,513,514,https://cosmos-rpc.polkachu.com
 190892289baf1e61,2026-11-26,cosmoshub,cosmoshub-4,indexed_complete,complete_index_query_not_block_scan,34049479,34064834,15356,634,634,635,https://cosmos-rpc.polkachu.com
 190892289baf1e61,2026-11-27,cosmoshub,cosmoshub-4,indexed_complete,complete_index_query_not_block_scan,34064835,34080196,15362,512,512,513,https://cosmos-rpc.polkachu.com
+190892289baf1e61,2026-11-28,cosmoshub,cosmoshub-4,indexed_complete,complete_index_query_not_block_scan,34080197,34095554,15358,470,470,470,https://cosmos-rpc.polkachu.com
 190892289baf1e61,2026-11-05,injective,injective-1,indexed_complete,complete_index_query_not_block_scan,190369588,190512196,142609,605,605,606,https://injective-rpc.polkachu.com
 190892289baf1e61,2026-11-06,injective,injective-1,indexed_complete,complete_index_query_not_block_scan,190512197,190653349,141153,587,587,588,https://injective-rpc.polkachu.com
 190892289baf1e61,2026-11-07,injective,injective-1,indexed_complete,complete_index_query_not_block_scan,190653350,190796822,143473,524,524,528,https://injective-rpc.polkachu.com
@@ -45,6 +46,7 @@ universe_id,date,chain,chain_id,coverage_status,coverage_method,start_height,end
 190892289baf1e61,2026-11-25,injective,injective-1,indexed_complete,complete_index_query_not_block_scan,193198324,193342156,143833,720,720,723,https://rpc-injective.keplr.app
 190892289baf1e61,2026-11-26,injective,injective-1,indexed_complete,complete_index_query_not_block_scan,193342157,193486250,144094,460,460,461,https://rpc-injective.keplr.app
 190892289baf1e61,2026-11-27,injective,injective-1,indexed_complete,complete_index_query_not_block_scan,193486251,193629879,143629,432,432,433,https://rpc-injective.keplr.app
+190892289baf1e61,2026-11-28,injective,injective-1,indexed_complete,complete_index_query_not_block_scan,193629880,193772987,143108,298,298,298,https://rpc-injective.keplr.app
 190892289baf1e61,2026-11-05,noble,noble-1,indexed_complete,complete_index_query_not_block_scan,63205667,63282378,76712,1047,1047,1050,https://noble-rpc.polkachu.com
 190892289baf1e61,2026-11-06,noble,noble-1,indexed_complete,complete_index_query_not_block_scan,63282379,63359773,77395,622,622,624,https://noble-rpc.polkachu.com
 190892289baf1e61,2026-11-07,noble,noble-1,indexed_complete,complete_index_query_not_block_scan,63359774,63437883,78110,392,392,392,https://noble-rpc.polkachu.com
@@ -68,6 +70,7 @@ universe_id,date,chain,chain_id,coverage_status,coverage_method,start_height,end
 190892289baf1e61,2026-11-25,noble,noble-1,indexed_complete,complete_index_query_not_block_scan,64756183,64834221,78039,244,244,244,https://noble-rpc.polkachu.com
 190892289baf1e61,2026-11-26,noble,noble-1,indexed_complete,complete_index_query_not_block_scan,64834222,64912523,78302,260,260,260,https://noble-rpc.polkachu.com
 190892289baf1e61,2026-11-27,noble,noble-1,indexed_complete,complete_index_query_not_block_scan,64912524,64990802,78279,230,230,230,https://noble-rpc.polkachu.com
+190892289baf1e61,2026-11-28,noble,noble-1,indexed_complete,complete_index_query_not_block_scan,64990803,65069280,78478,120,120,120,https://noble-rpc.polkachu.com
 190892289baf1e61,2026-11-05,osmosis,osmosis-1,indexed_complete,complete_index_query_not_block_scan,74130725,74235167,104443,4415,4415,4418,https://osmosis-rpc.polkachu.com
 190892289baf1e61,2026-11-06,osmosis,osmosis-1,indexed_complete,complete_index_query_not_block_scan,74235168,74339204,104037,3119,3119,3122,https://osmosis-rpc.polkachu.com
 190892289baf1e61,2026-11-07,osmosis,osmosis-1,indexed_complete,complete_index_query_not_block_scan,74339205,74443281,104077,2802,2802,2817,https://osmosis-rpc.polkachu.com
@@ -91,3 +94,4 @@ universe_id,date,chain,chain_id,coverage_status,coverage_method,start_height,end
 190892289baf1e61,2026-11-25,osmosis,osmosis-1,indexed_complete,complete_index_query_not_block_scan,76040376,76132364,91989,1904,1904,1907,https://osmosis-rpc.polkachu.com
 190892289baf1e61,2026-11-26,osmosis,osmosis-1,indexed_complete,complete_index_query_not_block_scan,76132365,76224936,92572,1789,1789,1793,https://osmosis-rpc.polkachu.com
 190892289baf1e61,2026-11-27,osmosis,osmosis-1,indexed_complete,complete_index_query_not_block_scan,76224937,76317471,92535,1776,1776,1781,https://osmosis-rpc.polkachu.com
+190892289baf1e61,2026-11-28,osmosis,osmosis-1,indexed_complete,complete_index_query_not_block_scan,76317472,76410605,93134,5027,5027,5029,https://osmosis-rpc.polkachu.com
