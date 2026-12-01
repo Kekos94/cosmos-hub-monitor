@@ -1,8 +1,8 @@
 {
   "source": "https://cosmos-rpc.polkachu.com",
   "from_height": 32785062,
-  "through_height": 34118036,
-  "observed_at": "2026-11-30T11:08:17.655111+00:00",
+  "through_height": 34130503,
+  "observed_at": "2026-12-01T19:02:34.599151+00:00",
   "records": [
     {
       "time_utc": "2026-10-23T06:12:31.931696275Z",
