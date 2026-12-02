@@ -25,3 +25,4 @@ universe_id,date,model,received_packets,candidate_receipts,candidate_transaction
 62bfaf30df0c4b2c,2026-11-28,pfm_v10_6_same_recv_message_bank_evidence_v1,873,64,64,64,62,62,0,0,0,0,809,2,124,124,candidate_proofs_complete,2026-12-02T00:00:00Z,7.101947308132875143184421535
 62bfaf30df0c4b2c,2026-11-29,pfm_v10_6_same_recv_message_bank_evidence_v1,1377,107,106,106,70,70,0,0,0,0,1270,37,140,140,candidate_proofs_complete,2026-12-02T00:00:00Z,5.083514887436456063907044299
 62bfaf30df0c4b2c,2026-11-30,pfm_v10_6_same_recv_message_bank_evidence_v1,1624,71,71,71,53,53,0,0,0,0,1553,18,106,106,candidate_proofs_complete,2026-12-02T00:00:00Z,3.263546798029556650246305419
+62bfaf30df0c4b2c,2026-12-01,pfm_v10_6_same_recv_message_bank_evidence_v1,827,29,24,24,22,20,0,2,0,0,798,7,42,42,candidate_proofs_complete,2026-12-02T00:00:00Z,2.418379685610640870616686820
