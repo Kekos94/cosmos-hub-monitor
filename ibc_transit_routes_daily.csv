@@ -653,7 +653,7 @@ universe_id,date,source_chain,via_chain,next_chain,confirmed_packets,failed_pack
 62bfaf30df0c4b2c,2026-11-30,osmosis-1,cosmoshub-4,injective-1,2,0,0
 62bfaf30df0c4b2c,2026-11-30,osmosis-1,cosmoshub-4,kava_2222-10,3,0,0
 62bfaf30df0c4b2c,2026-11-30,osmosis-1,cosmoshub-4,neutron-1,1,0,0
-62bfaf30df0c4b2c,2026-11-30,osmosis-1,cosmoshub-4,phoenix-1,1,0,1
+62bfaf30df0c4b2c,2026-11-30,osmosis-1,cosmoshub-4,phoenix-1,2,0,0
 62bfaf30df0c4b2c,2026-11-30,osmosis-1,cosmoshub-4,zigchain-1,6,0,0
 62bfaf30df0c4b2c,2026-11-30,phoenix-1,cosmoshub-4,kava_2222-10,1,0,0
 62bfaf30df0c4b2c,2026-11-30,phoenix-1,cosmoshub-4,osmosis-1,8,0,0
