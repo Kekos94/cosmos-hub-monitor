@@ -21,7 +21,7 @@ class ProviderResumeTests(unittest.TestCase):
                  patch.object(pipeline, 'Client') as client, \
                  patch.object(pipeline, 'collect_pages', side_effect=TimeoutError):
                 client.return_value.search.return_value = dict(total_count='0', txs=[])
-                pipeline.run_collection(cfg, old['universe_id'], root=root, budget=10)
+                pipeline._run_collection_pass(cfg, old['universe_id'], root=root, budget=10)
             build.assert_called_once()
             self.assertEqual(pipeline.read(folder / 'plan.json')['source'], 'https://new.test')
             archived = list((root / 'rejected').glob('*/*/*/*/plan.json'))

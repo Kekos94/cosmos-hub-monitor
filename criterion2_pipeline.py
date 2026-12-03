@@ -282,16 +282,17 @@ def registry_assets(chain):
     return dict(source=url,observed_at=datetime.now(timezone.utc).isoformat(),raw_sha256=digest(data),mapping=asset_index(data))
 
 
-def run_collection(cfg,uid,*,budget=1200,start_date=None,root=DATA):
+def _run_collection_pass(cfg,uid,*,budget=1200,start_date=None,root=DATA,chains=None):
     if budget<=0:raise ValueError('Invalid collection budget')
     yesterday=str(datetime.now(timezone.utc).date()-timedelta(days=1))
     first=start_date or yesterday
     if date.fromisoformat(first)>date.fromisoformat(yesterday):raise ValueError('Start date is not closed')
     deadline=time.monotonic()+budget;errors=[]
     # Share the remaining budget so fast chains release time for later ones.
-    for index,chain in enumerate(cfg['chains']):
+    chains = cfg['chains'] if chains is None else chains
+    for index,chain in enumerate(chains):
         remaining=max(0,deadline-time.monotonic())
-        slice_seconds=remaining/(len(cfg['chains'])-index)
+        slice_seconds=remaining/(len(chains)-index)
         token=http.REQUEST_DEADLINE.set(min(deadline,time.monotonic()+slice_seconds))
         try:
             base=Path(root)/uid/chain['name'];existing=sorted(base.glob('*/plan.json'))
@@ -347,6 +348,20 @@ def run_collection(cfg,uid,*,budget=1200,start_date=None,root=DATA):
             print('Criterion 2 error: '+errors[-1],flush=True)
         finally:http.REQUEST_DEADLINE.reset(token)
     if errors:raise RuntimeError('\n'.join(errors))
+
+
+def run_collection(cfg,uid,*,budget=1200,start_date=None,root=DATA):
+    from ibc_collection_budget import collect_with_budget
+    yesterday=str(datetime.now(timezone.utc).date()-timedelta(days=1))
+    def pending(chain):
+        plans=sorted((Path(root)/uid/chain['name']).glob('*/plan.json'))
+        return (not plans or plans[-1].parent.name < yesterday or
+                not inspect_day(plans[-1].parent)['complete'])
+    def attempt(chain,seconds):
+        _run_collection_pass(cfg,uid,budget=seconds,start_date=start_date,
+                             root=root,chains=[chain])
+    collect_with_budget(cfg['chains'],attempt,pending,budget,
+                        cfg.get('scope','IBC'),lambda chain:chain['name'])
 
 
 def main():

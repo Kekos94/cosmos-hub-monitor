@@ -61,6 +61,9 @@ def ibc(day):
         complete = {row['chain_id'] for row in rows if row['coverage_status'] == status}
         expected = {chain['chain_id'] for chain in config['chains']}
         lines.append(f'{label} : {len(complete & expected)}/{len(expected)} chaînes complètes')
+        missing = [chain['name'] for chain in config['chains'] if chain['chain_id'] not in complete]
+        if missing:
+            lines.append('  À compléter : ' + ', '.join(missing))
     transit = rows_for('ibc_transit_daily.csv', day)
     if transit:
         row = transit[-1]
@@ -78,6 +81,9 @@ def message_for(run, address):
     day = (started.astimezone(timezone.utc).date() - timedelta(days=1)).isoformat()
     outcome = OUTCOMES.get(run['conclusion'], run['conclusion'])
     lines = economy(day) if name == 'Économie' else ibc(day)
+    if name == 'IBC' and run['conclusion'] == 'success' and any(
+            line.startswith('  À compléter :') for line in lines):
+        outcome = 'Collecte incomplète'
     message = EmailMessage()
     message['From'] = address
     message['To'] = address

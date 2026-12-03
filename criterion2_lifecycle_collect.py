@@ -104,13 +104,13 @@ def journals(root=LIFE_ROOT):
         yield d
 
 
-def run(*,budget=600,start_date=None,root=LIFE_ROOT):
+def _run_pass(*,budget=600,start_date=None,root=LIFE_ROOT,selected=None):
     if budget<=0:raise ValueError('Invalid lifecycle budget')
     cfg,uid=config();refs=reference_plans();yesterday=str(datetime.now(timezone.utc).date()-timedelta(days=1))
     first=start_date or min((day for _,day in refs),default=yesterday)
     if date.fromisoformat(first)>date.fromisoformat(yesterday):raise ValueError('Lifecycle day is not closed')
     members=sorted([dict(name=c['name'],chain_id=c['chain_id']) for c in cfg['chains']],key=lambda c:c['name'])
-    work=[(scope,chain) for scope in ORDER for chain in cfg['chains']];deadline=time.monotonic()+budget;cache={};errors=[]
+    work=selected if selected is not None else [(scope,chain) for scope in ORDER for chain in cfg['chains']];deadline=time.monotonic()+budget;cache={};errors=[]
     for index,(scope,chain) in enumerate(work):
         if time.monotonic()>=deadline:break
         slice_end=min(deadline,time.monotonic()+max(30,(deadline-time.monotonic())/(len(work)-index)))
@@ -150,6 +150,22 @@ def run(*,budget=600,start_date=None,root=LIFE_ROOT):
             errors.append(f'{chain["name"]} {scope}: {exc}');print('Lifecycle error: '+errors[-1],flush=True)
         finally:http.REQUEST_DEADLINE.reset(token)
     if errors:raise RuntimeError('\n'.join(errors))
+
+
+def run(*,budget=600,start_date=None,root=LIFE_ROOT):
+    from ibc_collection_budget import collect_with_budget
+    cfg,uid=config()
+    yesterday=str(datetime.now(timezone.utc).date()-timedelta(days=1))
+    work=[(scope,chain) for scope in ORDER for chain in cfg['chains']]
+    def pending(item):
+        scope,chain=item
+        paths=sorted((Path(root)/uid/chain['name']).glob('*/'+scope+'.json.gz'))
+        return (not paths or paths[-1].parent.name < yesterday or
+                not inspect(read(paths[-1]))['complete'])
+    def attempt(item,seconds):
+        _run_pass(budget=seconds,start_date=start_date,root=root,selected=[item])
+    collect_with_budget(work,attempt,pending,budget,'IBC confirmations',
+                        lambda item:item[1]['name']+' '+item[0])
 
 
 def main():
