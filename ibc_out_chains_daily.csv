@@ -121,5 +121,5 @@ universe_id,date,chain,chain_id,coverage_status,scope,sent_packets,priced_packet
 190892289baf1e61,2026-12-01,osmosis,osmosis-1,indexed_complete,ics20_v1_gross_sent,1643,1215,428,233576.829408601640107949346782863953787,,0,historical_daily_reference_not_execution_price
 190892289baf1e61,2026-12-02,osmosis,osmosis-1,indexed_complete,ics20_v1_gross_sent,2432,1987,445,508740.564740881329374283706130998057436301,,0,historical_daily_reference_not_execution_price
 190892289baf1e61,2026-12-03,osmosis,osmosis-1,indexed_complete,ics20_v1_gross_sent,2111,1471,640,415265.698754754343617787386744323168566,,0,historical_daily_reference_not_execution_price
-190892289baf1e61,2026-12-04,osmosis,osmosis-1,indexed_complete,ics20_v1_gross_sent,2531,1814,717,373948.339950175872084776729921123229180,,0,historical_daily_reference_not_execution_price
-190892289baf1e61,2026-12-05,osmosis,osmosis-1,indexed_complete,ics20_v1_gross_sent,2485,1656,829,239152.037738988147796579719060265616025,,0,historical_daily_reference_not_execution_price
+190892289baf1e61,2026-12-04,osmosis,osmosis-1,indexed_complete,ics20_v1_gross_sent,2531,1936,595,379476.534753360010214539125037523229180,,0,historical_daily_reference_not_execution_price
+190892289baf1e61,2026-12-05,osmosis,osmosis-1,indexed_complete,ics20_v1_gross_sent,2485,1893,592,261132.48405423795064320111126558661579820,,0,historical_daily_reference_not_execution_price
