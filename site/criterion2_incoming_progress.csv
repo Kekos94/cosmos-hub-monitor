@@ -29,6 +29,7 @@ a531449b14fe390e,2026-12-01,cosmoshub,cosmoshub-4,indexed_complete,794,794,827,h
 a531449b14fe390e,2026-12-02,cosmoshub,cosmoshub-4,indexed_complete,1555,1555,1557,https://cosmos-rpc.polkachu.com
 a531449b14fe390e,2026-12-03,cosmoshub,cosmoshub-4,indexed_complete,1434,1434,1434,https://cosmos-rpc.polkachu.com
 a531449b14fe390e,2026-12-04,cosmoshub,cosmoshub-4,indexed_complete,1642,1642,1644,https://cosmos-rpc.polkachu.com
+a531449b14fe390e,2026-12-05,cosmoshub,cosmoshub-4,indexed_complete,1657,1657,1659,https://cosmos-rpc.polkachu.com
 a531449b14fe390e,2026-11-05,injective,injective-1,indexed_complete,739,739,744,https://injective-rpc.polkachu.com
 a531449b14fe390e,2026-11-06,injective,injective-1,indexed_complete,585,585,590,https://injective-rpc.polkachu.com
 a531449b14fe390e,2026-11-07,injective,injective-1,indexed_complete,619,619,620,https://injective-rpc.polkachu.com
@@ -59,6 +60,7 @@ a531449b14fe390e,2026-12-01,injective,injective-1,indexed_complete,466,466,467,h
 a531449b14fe390e,2026-12-02,injective,injective-1,indexed_complete,378,378,381,https://rpc-injective.keplr.app
 a531449b14fe390e,2026-12-03,injective,injective-1,indexed_complete,812,812,817,https://rpc-injective.keplr.app
 a531449b14fe390e,2026-12-04,injective,injective-1,indexed_complete,935,935,944,https://rpc-injective.keplr.app
+a531449b14fe390e,2026-12-05,injective,injective-1,indexed_complete,994,994,1000,https://rpc-injective.keplr.app
 a531449b14fe390e,2026-11-05,noble,noble-1,indexed_complete,1177,1177,1182,https://noble-rpc.polkachu.com
 a531449b14fe390e,2026-11-06,noble,noble-1,indexed_complete,734,734,736,https://noble-rpc.polkachu.com
 a531449b14fe390e,2026-11-07,noble,noble-1,indexed_complete,509,509,509,https://noble-rpc.polkachu.com
@@ -89,6 +91,7 @@ a531449b14fe390e,2026-12-01,noble,noble-1,indexed_complete,146,146,146,https://n
 a531449b14fe390e,2026-12-02,noble,noble-1,indexed_complete,144,144,144,https://noble-rpc.polkachu.com
 a531449b14fe390e,2026-12-03,noble,noble-1,indexed_complete,208,208,209,https://noble-rpc.polkachu.com
 a531449b14fe390e,2026-12-04,noble,noble-1,indexed_complete,398,398,402,https://noble-rpc.polkachu.com
+a531449b14fe390e,2026-12-05,noble,noble-1,indexed_complete,354,354,354,https://noble-rpc.polkachu.com
 a531449b14fe390e,2026-11-05,osmosis,osmosis-1,indexed_complete,3551,3551,3626,https://osmosis-rpc.polkachu.com
 a531449b14fe390e,2026-11-06,osmosis,osmosis-1,indexed_complete,2627,2627,2652,https://osmosis-rpc.polkachu.com
 a531449b14fe390e,2026-11-07,osmosis,osmosis-1,indexed_complete,2423,2423,2455,https://osmosis-rpc.polkachu.com
@@ -119,3 +122,4 @@ a531449b14fe390e,2026-12-01,osmosis,osmosis-1,indexed_complete,1638,1638,1679,ht
 a531449b14fe390e,2026-12-02,osmosis,osmosis-1,indexed_complete,2362,2362,2385,https://osmosis-rpc.polkachu.com
 a531449b14fe390e,2026-12-03,osmosis,osmosis-1,indexed_complete,2062,2062,2073,https://osmosis-rpc.polkachu.com
 a531449b14fe390e,2026-12-04,osmosis,osmosis-1,indexed_complete,2508,2508,2524,https://osmosis-rpc.polkachu.com
+a531449b14fe390e,2026-12-05,osmosis,osmosis-1,indexed_complete,2387,2387,2426,https://osmosis-rpc.polkachu.com
