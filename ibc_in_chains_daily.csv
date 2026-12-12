@@ -35,6 +35,7 @@ a531449b14fe390e,2026-12-07,cosmoshub,cosmoshub-4,indexed_complete,ics20_v1_rece
 a531449b14fe390e,2026-12-08,cosmoshub,cosmoshub-4,indexed_complete,ics20_v1_received_ack_observed,1524,1422,0,102,275,1147,1318688.7396209938212599947770,,receive_transaction_ack_only
 a531449b14fe390e,2026-12-09,cosmoshub,cosmoshub-4,indexed_complete,ics20_v1_received_ack_observed,1470,1399,0,71,267,1132,32908.6774819613513618133115,,receive_transaction_ack_only
 a531449b14fe390e,2026-12-10,cosmoshub,cosmoshub-4,indexed_complete,ics20_v1_received_ack_observed,1491,1416,0,75,293,1123,42235.856888486447379680470,,receive_transaction_ack_only
+a531449b14fe390e,2026-12-11,cosmoshub,cosmoshub-4,indexed_complete,ics20_v1_received_ack_observed,1420,1370,0,50,226,1144,23206.8192959923458026495180,,receive_transaction_ack_only
 a531449b14fe390e,2026-11-05,injective,injective-1,indexed_complete,ics20_v1_received_ack_observed,744,491,3,250,451,40,2400809.020200820416306598143633449678756,,receive_transaction_ack_only
 a531449b14fe390e,2026-11-06,injective,injective-1,indexed_complete,ics20_v1_received_ack_observed,590,409,4,177,387,22,532978.012830697214894211795766297279558,,receive_transaction_ack_only
 a531449b14fe390e,2026-11-07,injective,injective-1,indexed_complete,ics20_v1_received_ack_observed,620,469,2,149,382,87,203157.61582064988125930028289196305736,,receive_transaction_ack_only
@@ -71,6 +72,7 @@ a531449b14fe390e,2026-12-07,injective,injective-1,indexed_complete,ics20_v1_rece
 a531449b14fe390e,2026-12-08,injective,injective-1,indexed_complete,ics20_v1_received_ack_observed,485,375,4,106,353,22,1056377.756121278804095900636343489183602,,receive_transaction_ack_only
 a531449b14fe390e,2026-12-09,injective,injective-1,indexed_complete,ics20_v1_received_ack_observed,495,376,5,114,286,90,611652.617759497405625082170404459877610,,receive_transaction_ack_only
 a531449b14fe390e,2026-12-10,injective,injective-1,indexed_complete,ics20_v1_received_ack_observed,554,451,6,97,418,33,1664576.505412691763766598496578582340664,,receive_transaction_ack_only
+a531449b14fe390e,2026-12-11,injective,injective-1,indexed_complete,ics20_v1_received_ack_observed,486,415,3,68,392,23,364044.8673447554716518885073049879464070,,receive_transaction_ack_only
 a531449b14fe390e,2026-11-05,noble,noble-1,indexed_complete,ics20_v1_received_ack_observed,1182,456,1,725,455,1,1008427.9809264113789817787488,,receive_transaction_ack_only
 a531449b14fe390e,2026-11-06,noble,noble-1,indexed_complete,ics20_v1_received_ack_observed,736,328,1,407,326,2,2470640.7791493571221381684752,,receive_transaction_ack_only
 a531449b14fe390e,2026-11-07,noble,noble-1,indexed_complete,ics20_v1_received_ack_observed,509,253,0,256,249,4,1259067.082423584292920598047,,receive_transaction_ack_only
@@ -107,6 +109,7 @@ a531449b14fe390e,2026-12-07,noble,noble-1,indexed_complete,ics20_v1_received_ack
 a531449b14fe390e,2026-12-08,noble,noble-1,indexed_complete,ics20_v1_received_ack_observed,185,125,2,58,120,5,667681.2711463747572125909416,,receive_transaction_ack_only
 a531449b14fe390e,2026-12-09,noble,noble-1,indexed_complete,ics20_v1_received_ack_observed,166,107,0,59,103,4,107149.6601492358724853327248,,receive_transaction_ack_only
 a531449b14fe390e,2026-12-10,noble,noble-1,indexed_complete,ics20_v1_received_ack_observed,150,79,0,71,78,1,78943.7964287345893588623555,,receive_transaction_ack_only
+a531449b14fe390e,2026-12-11,noble,noble-1,indexed_complete,ics20_v1_received_ack_observed,123,92,0,31,90,2,153406.1128124040943606561252,,receive_transaction_ack_only
 a531449b14fe390e,2026-11-05,osmosis,osmosis-1,indexed_complete,ics20_v1_received_ack_observed,3626,1840,75,1711,1469,371,1238083.025396857355124063793736337492651966,,receive_transaction_ack_only
 a531449b14fe390e,2026-11-06,osmosis,osmosis-1,indexed_complete,ics20_v1_received_ack_observed,2652,1244,29,1379,1144,100,1125919.08698797442896433358249629006650122,,receive_transaction_ack_only
 a531449b14fe390e,2026-11-07,osmosis,osmosis-1,indexed_complete,ics20_v1_received_ack_observed,2455,792,28,1635,623,169,418092.86702546373388879476358698124862795,,receive_transaction_ack_only
@@ -143,3 +146,4 @@ a531449b14fe390e,2026-12-07,osmosis,osmosis-1,indexed_complete,ics20_v1_received
 a531449b14fe390e,2026-12-08,osmosis,osmosis-1,indexed_complete,ics20_v1_received_ack_observed,1390,481,14,895,326,155,335729.6214180706445545191616100784768384060,,receive_transaction_ack_only
 a531449b14fe390e,2026-12-09,osmosis,osmosis-1,indexed_complete,ics20_v1_received_ack_observed,1567,644,13,910,412,232,63448.637006718335431988884425883781762,,receive_transaction_ack_only
 a531449b14fe390e,2026-12-10,osmosis,osmosis-1,indexed_complete,ics20_v1_received_ack_observed,1560,613,10,937,372,241,104392.34313429615909812855898438367666567,,receive_transaction_ack_only
+a531449b14fe390e,2026-12-11,osmosis,osmosis-1,indexed_complete,ics20_v1_received_ack_observed,1270,451,10,809,276,175,47201.151177426497267446767038339960235075,,receive_transaction_ack_only
