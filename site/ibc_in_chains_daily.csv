@@ -159,7 +159,7 @@ a531449b14fe390e,2026-12-08,osmosis,osmosis-1,indexed_complete,ics20_v1_received
 a531449b14fe390e,2026-12-09,osmosis,osmosis-1,indexed_complete,ics20_v1_received_ack_observed,1567,644,13,910,414,230,63600.359197473245631280275857883781762,,receive_transaction_ack_only
 a531449b14fe390e,2026-12-10,osmosis,osmosis-1,indexed_complete,ics20_v1_received_ack_observed,1560,613,10,937,372,241,104392.34313429615909812855898438367666567,,receive_transaction_ack_only
 a531449b14fe390e,2026-12-11,osmosis,osmosis-1,indexed_complete,ics20_v1_received_ack_observed,1270,451,10,809,290,161,49041.241958903034945826696033539960235075,,receive_transaction_ack_only
-a531449b14fe390e,2026-12-12,osmosis,osmosis-1,indexed_complete,ics20_v1_received_ack_observed,1289,439,7,843,293,146,40003.7725713521133413287143540135397130,,receive_transaction_ack_only
-a531449b14fe390e,2026-12-13,osmosis,osmosis-1,indexed_complete,ics20_v1_received_ack_observed,1363,425,7,931,273,152,27045.228510597396095056283233763706427,,receive_transaction_ack_only
-a531449b14fe390e,2026-12-14,osmosis,osmosis-1,indexed_complete,ics20_v1_received_ack_observed,1585,551,45,989,385,166,31930.156001192029001500712948538244305,,receive_transaction_ack_only
-a531449b14fe390e,2026-12-15,osmosis,osmosis-1,indexed_complete,ics20_v1_received_ack_observed,1437,531,17,889,302,229,45775.418101157818906023331856577663808,,receive_transaction_ack_only
+a531449b14fe390e,2026-12-12,osmosis,osmosis-1,indexed_complete,ics20_v1_received_ack_observed,1289,439,7,843,301,138,40006.45627365490368647241286569978260021678,,receive_transaction_ack_only
+a531449b14fe390e,2026-12-13,osmosis,osmosis-1,indexed_complete,ics20_v1_received_ack_observed,1363,425,7,931,274,151,27045.242630240761609542834154163706427,,receive_transaction_ack_only
+a531449b14fe390e,2026-12-14,osmosis,osmosis-1,indexed_complete,ics20_v1_received_ack_observed,1585,551,45,989,404,147,32235.393029767854314715718654138244305,,receive_transaction_ack_only
+a531449b14fe390e,2026-12-15,osmosis,osmosis-1,indexed_complete,ics20_v1_received_ack_observed,1437,531,17,889,345,186,50142.78309826364695221921967236170550100,,receive_transaction_ack_only
