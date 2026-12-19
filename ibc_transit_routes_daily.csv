@@ -866,7 +866,7 @@ universe_id,date,source_chain,via_chain,next_chain,confirmed_packets,failed_pack
 62bfaf30df0c4b2c,2026-12-13,injective-1,cosmoshub-4,osmosis-1,1,0,0
 62bfaf30df0c4b2c,2026-12-13,osmosis-1,cosmoshub-4,axelar-dojo-1,1,0,0
 62bfaf30df0c4b2c,2026-12-13,osmosis-1,cosmoshub-4,dymension_1100-1,1,0,0
-62bfaf30df0c4b2c,2026-12-13,osmosis-1,cosmoshub-4,mantra-1,0,0,1
+62bfaf30df0c4b2c,2026-12-13,osmosis-1,cosmoshub-4,mantra-1,0,1,0
 62bfaf30df0c4b2c,2026-12-13,osmosis-1,cosmoshub-4,noble-1,1,0,0
 62bfaf30df0c4b2c,2026-12-13,osmosis-1,cosmoshub-4,phoenix-1,1,0,0
 62bfaf30df0c4b2c,2026-12-13,osmosis-1,cosmoshub-4,zigchain-1,9,0,0
@@ -888,7 +888,7 @@ universe_id,date,source_chain,via_chain,next_chain,confirmed_packets,failed_pack
 62bfaf30df0c4b2c,2026-12-14,osmosis-1,cosmoshub-4,dymension_1100-1,2,0,0
 62bfaf30df0c4b2c,2026-12-14,osmosis-1,cosmoshub-4,injective-1,1,0,0
 62bfaf30df0c4b2c,2026-12-14,osmosis-1,cosmoshub-4,juno-1,14,0,0
-62bfaf30df0c4b2c,2026-12-14,osmosis-1,cosmoshub-4,mantra-1,0,0,1
+62bfaf30df0c4b2c,2026-12-14,osmosis-1,cosmoshub-4,mantra-1,1,0,0
 62bfaf30df0c4b2c,2026-12-14,osmosis-1,cosmoshub-4,zigchain-1,1,0,0
 62bfaf30df0c4b2c,2026-12-14,phoenix-1,cosmoshub-4,core-1,1,0,0
 62bfaf30df0c4b2c,2026-12-14,phoenix-1,cosmoshub-4,dymension_1100-1,1,0,0
@@ -952,3 +952,19 @@ universe_id,date,source_chain,via_chain,next_chain,confirmed_packets,failed_pack
 62bfaf30df0c4b2c,2026-12-17,phoenix-1,cosmoshub-4,osmosis-1,4,0,0
 62bfaf30df0c4b2c,2026-12-17,phoenix-1,cosmoshub-4,zigchain-1,1,0,0
 62bfaf30df0c4b2c,2026-12-17,zigchain-1,cosmoshub-4,osmosis-1,1,0,0
+62bfaf30df0c4b2c,2026-12-18,Oraichain,cosmoshub-4,osmosis-1,1,0,0
+62bfaf30df0c4b2c,2026-12-18,core-1,cosmoshub-4,osmosis-1,1,0,0
+62bfaf30df0c4b2c,2026-12-18,dungeon-1,cosmoshub-4,phoenix-1,2,0,0
+62bfaf30df0c4b2c,2026-12-18,dymension_1100-1,cosmoshub-4,osmosis-1,2,0,0
+62bfaf30df0c4b2c,2026-12-18,juno-1,cosmoshub-4,injective-1,1,0,0
+62bfaf30df0c4b2c,2026-12-18,kava_2222-10,cosmoshub-4,osmosis-1,1,0,0
+62bfaf30df0c4b2c,2026-12-18,kava_2222-10,cosmoshub-4,phoenix-1,1,0,0
+62bfaf30df0c4b2c,2026-12-18,mantra-1,cosmoshub-4,dymension_1100-1,1,0,0
+62bfaf30df0c4b2c,2026-12-18,osmosis-1,cosmoshub-4,dungeon-1,1,0,0
+62bfaf30df0c4b2c,2026-12-18,osmosis-1,cosmoshub-4,juno-1,1,0,0
+62bfaf30df0c4b2c,2026-12-18,osmosis-1,cosmoshub-4,kava_2222-10,1,0,0
+62bfaf30df0c4b2c,2026-12-18,osmosis-1,cosmoshub-4,neutron-1,1,0,0
+62bfaf30df0c4b2c,2026-12-18,osmosis-1,cosmoshub-4,phoenix-1,1,0,0
+62bfaf30df0c4b2c,2026-12-18,osmosis-1,cosmoshub-4,zigchain-1,1,0,0
+62bfaf30df0c4b2c,2026-12-18,phoenix-1,cosmoshub-4,osmosis-1,2,0,0
+62bfaf30df0c4b2c,2026-12-18,zigchain-1,cosmoshub-4,osmosis-1,1,0,0
