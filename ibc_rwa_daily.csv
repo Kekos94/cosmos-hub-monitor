@@ -34,3 +34,5 @@ date,chain_id,product_id,symbol,verified_in,verified_out,confirmed_in,confirmed_
 2026-12-18,osmosis-1,ondo_usdy,USDY,0,1,,8.881064528093845436,-8.881064528093845436,0,0,0,
 2026-12-19,noble-1,ondo_usdy,USDY,2,2,5.510291794528551846,5.510291794528551846,0,0,0,0,
 2026-12-19,osmosis-1,ondo_usdy,USDY,0,0,,,,2,0,0,
+2026-12-20,noble-1,ondo_usdy,USDY,1,0,0.022539961259729843,,,0,0,0,
+2026-12-20,osmosis-1,ondo_usdy,USDY,0,0,,,,1,0,0,
