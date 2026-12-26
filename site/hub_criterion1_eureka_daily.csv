@@ -50,3 +50,4 @@ date,start_height,end_height,status,indexed_transactions,transactions_without_fe
 2026-12-22,34440743,34456104,indexed_fee_verified,12,0,0.058399,0.028547,0.08707520328009557681108266838,https://cosmos-rpc.polkachu.com,2026-12-23T08:30:52.293785+00:00
 2026-12-23,34456105,34471468,indexed_fee_verified,0,0,0,0,0E+6,https://cosmos-rpc.polkachu.com,2026-12-24T08:30:57.694684+00:00
 2026-12-24,34471469,34486800,indexed_fee_verified,8,0,0.023225,0.008814,0.03869446459231570417969359482,https://cosmos-rpc.polkachu.com,2026-12-25T08:52:53.340197+00:00
+2026-12-25,34486801,34502141,indexed_fee_verified,0,0,0,0,0E+6,https://cosmos-rpc.polkachu.com,2026-12-26T08:28:48.258292+00:00
