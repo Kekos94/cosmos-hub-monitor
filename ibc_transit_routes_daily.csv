@@ -1063,3 +1063,13 @@ universe_id,date,source_chain,via_chain,next_chain,confirmed_packets,failed_pack
 62bfaf30df0c4b2c,2026-12-24,phoenix-1,cosmoshub-4,zigchain-1,1,0,0
 62bfaf30df0c4b2c,2026-12-24,zigchain-1,cosmoshub-4,osmosis-1,1,0,0
 62bfaf30df0c4b2c,2026-12-24,zigchain-1,cosmoshub-4,phoenix-1,1,0,0
+62bfaf30df0c4b2c,2026-12-25,agoric-3,cosmoshub-4,osmosis-1,1,0,0
+62bfaf30df0c4b2c,2026-12-25,bbn-1,cosmoshub-4,core-1,1,0,0
+62bfaf30df0c4b2c,2026-12-25,core-1,cosmoshub-4,coreum-mainnet-1,2,0,0
+62bfaf30df0c4b2c,2026-12-25,core-1,cosmoshub-4,osmosis-1,1,0,0
+62bfaf30df0c4b2c,2026-12-25,dimension_37-1,cosmoshub-4,injective-1,1,0,0
+62bfaf30df0c4b2c,2026-12-25,dymension_1100-1,cosmoshub-4,osmosis-1,1,0,0
+62bfaf30df0c4b2c,2026-12-25,juno-1,cosmoshub-4,osmosis-1,1,0,0
+62bfaf30df0c4b2c,2026-12-25,neutron-1,cosmoshub-4,osmosis-1,1,0,0
+62bfaf30df0c4b2c,2026-12-25,osmosis-1,cosmoshub-4,injective-1,2,0,0
+62bfaf30df0c4b2c,2026-12-25,zigchain-1,cosmoshub-4,osmosis-1,1,0,0
