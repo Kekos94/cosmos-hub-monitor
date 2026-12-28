@@ -207,6 +207,10 @@ universe_id,date,chain,chain_id,scope,coverage_status,scanned_heights,expected_h
 4824de746173ff1d,2026-12-26,cosmoshub,cosmoshub-4,ics20_v1_timeout,indexed_complete,15376,15376,0,https://cosmos-rpc.polkachu.com
 4824de746173ff1d,2026-12-26,cosmoshub,cosmoshub-4,ics20_v1_timeout_close,indexed_complete,15376,15376,0,https://cosmos-rpc.polkachu.com
 4824de746173ff1d,2026-12-26,cosmoshub,cosmoshub-4,ics20_v1_write_ack,indexed_complete,15376,15376,1384,https://cosmos-rpc.polkachu.com
+4824de746173ff1d,2026-12-27,cosmoshub,cosmoshub-4,ics20_v1_source_ack,indexed_complete,15359,15359,337,https://cosmos-rpc.polkachu.com
+4824de746173ff1d,2026-12-27,cosmoshub,cosmoshub-4,ics20_v1_timeout,indexed_complete,15359,15359,0,https://cosmos-rpc.polkachu.com
+4824de746173ff1d,2026-12-27,cosmoshub,cosmoshub-4,ics20_v1_timeout_close,indexed_complete,15359,15359,0,https://cosmos-rpc.polkachu.com
+4824de746173ff1d,2026-12-27,cosmoshub,cosmoshub-4,ics20_v1_write_ack,indexed_complete,15359,15359,1485,https://cosmos-rpc.polkachu.com
 4824de746173ff1d,2026-11-05,injective,injective-1,ics20_v1_source_ack,indexed_complete,142609,142609,607,https://injective-rpc.polkachu.com
 4824de746173ff1d,2026-11-05,injective,injective-1,ics20_v1_timeout,indexed_complete,142609,142609,1,https://injective-rpc.polkachu.com
 4824de746173ff1d,2026-11-05,injective,injective-1,ics20_v1_timeout_close,indexed_complete,142609,142609,0,https://injective-rpc.polkachu.com
@@ -415,6 +419,10 @@ universe_id,date,chain,chain_id,scope,coverage_status,scanned_heights,expected_h
 4824de746173ff1d,2026-12-26,injective,injective-1,ics20_v1_timeout,indexed_complete,143291,143291,0,https://rpc-injective.keplr.app
 4824de746173ff1d,2026-12-26,injective,injective-1,ics20_v1_timeout_close,indexed_complete,143291,143291,0,https://rpc-injective.keplr.app
 4824de746173ff1d,2026-12-26,injective,injective-1,ics20_v1_write_ack,indexed_complete,143291,143291,161,https://rpc-injective.keplr.app
+4824de746173ff1d,2026-12-27,injective,injective-1,ics20_v1_source_ack,indexed_complete,143479,143479,194,https://rpc-injective.keplr.app
+4824de746173ff1d,2026-12-27,injective,injective-1,ics20_v1_timeout,indexed_complete,143479,143479,0,https://rpc-injective.keplr.app
+4824de746173ff1d,2026-12-27,injective,injective-1,ics20_v1_timeout_close,indexed_complete,143479,143479,0,https://rpc-injective.keplr.app
+4824de746173ff1d,2026-12-27,injective,injective-1,ics20_v1_write_ack,indexed_complete,143479,143479,227,https://rpc-injective.keplr.app
 4824de746173ff1d,2026-11-05,noble,noble-1,ics20_v1_source_ack,indexed_complete,76712,76712,1116,https://noble-rpc.polkachu.com
 4824de746173ff1d,2026-11-05,noble,noble-1,ics20_v1_timeout,indexed_complete,76712,76712,2,https://noble-rpc.polkachu.com
 4824de746173ff1d,2026-11-05,noble,noble-1,ics20_v1_timeout_close,indexed_complete,76712,76712,0,https://noble-rpc.polkachu.com
@@ -623,6 +631,10 @@ universe_id,date,chain,chain_id,scope,coverage_status,scanned_heights,expected_h
 4824de746173ff1d,2026-12-26,noble,noble-1,ics20_v1_timeout,indexed_complete,78923,78923,1,https://noble-rpc.polkachu.com
 4824de746173ff1d,2026-12-26,noble,noble-1,ics20_v1_timeout_close,indexed_complete,78923,78923,0,https://noble-rpc.polkachu.com
 4824de746173ff1d,2026-12-26,noble,noble-1,ics20_v1_write_ack,indexed_complete,78923,78923,49,https://noble-rpc.polkachu.com
+4824de746173ff1d,2026-12-27,noble,noble-1,ics20_v1_source_ack,indexed_complete,78674,78674,113,https://noble-rpc.polkachu.com
+4824de746173ff1d,2026-12-27,noble,noble-1,ics20_v1_timeout,indexed_complete,78674,78674,2,https://noble-rpc.polkachu.com
+4824de746173ff1d,2026-12-27,noble,noble-1,ics20_v1_timeout_close,indexed_complete,78674,78674,0,https://noble-rpc.polkachu.com
+4824de746173ff1d,2026-12-27,noble,noble-1,ics20_v1_write_ack,indexed_complete,78674,78674,115,https://noble-rpc.polkachu.com
 4824de746173ff1d,2026-11-05,osmosis,osmosis-1,ics20_v1_source_ack,indexed_complete,104443,104443,4379,https://osmosis-rpc.polkachu.com
 4824de746173ff1d,2026-11-05,osmosis,osmosis-1,ics20_v1_timeout,indexed_complete,104443,104443,15,https://osmosis-rpc.polkachu.com
 4824de746173ff1d,2026-11-05,osmosis,osmosis-1,ics20_v1_timeout_close,indexed_complete,104443,104443,0,https://osmosis-rpc.polkachu.com
@@ -831,3 +843,7 @@ universe_id,date,chain,chain_id,scope,coverage_status,scanned_heights,expected_h
 4824de746173ff1d,2026-12-26,osmosis,osmosis-1,ics20_v1_timeout,indexed_complete,99339,99339,11,https://osmosis-rpc.polkachu.com
 4824de746173ff1d,2026-12-26,osmosis,osmosis-1,ics20_v1_timeout_close,indexed_complete,99339,99339,0,https://osmosis-rpc.polkachu.com
 4824de746173ff1d,2026-12-26,osmosis,osmosis-1,ics20_v1_write_ack,indexed_complete,99339,99339,946,https://osmosis-rpc.polkachu.com
+4824de746173ff1d,2026-12-27,osmosis,osmosis-1,ics20_v1_source_ack,indexed_complete,100473,100473,1232,https://osmosis-rpc.polkachu.com
+4824de746173ff1d,2026-12-27,osmosis,osmosis-1,ics20_v1_timeout,indexed_complete,100473,100473,0,https://osmosis-rpc.polkachu.com
+4824de746173ff1d,2026-12-27,osmosis,osmosis-1,ics20_v1_timeout_close,indexed_complete,100473,100473,0,https://osmosis-rpc.polkachu.com
+4824de746173ff1d,2026-12-27,osmosis,osmosis-1,ics20_v1_write_ack,indexed_complete,100473,100473,1276,https://osmosis-rpc.polkachu.com
