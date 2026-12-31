@@ -219,7 +219,7 @@ universe_id,date,chain,chain_id,coverage_status,scope,sent_packets,priced_packet
 190892289baf1e61,2026-12-24,osmosis,osmosis-1,indexed_complete,ics20_v1_gross_sent,1315,995,320,107782.876455797452511985381681434846396,,0,historical_daily_reference_not_execution_price
 190892289baf1e61,2026-12-25,osmosis,osmosis-1,indexed_complete,ics20_v1_gross_sent,1183,799,384,134361.325411196186969633869429562305308,,0,historical_daily_reference_not_execution_price
 190892289baf1e61,2026-12-26,osmosis,osmosis-1,indexed_complete,ics20_v1_gross_sent,974,524,450,222545.9423378729186364435253188592378456,,0,historical_daily_reference_not_execution_price
-190892289baf1e61,2026-12-27,osmosis,osmosis-1,indexed_complete,ics20_v1_gross_sent,1256,818,438,192677.097161038829429625855401207890153,,0,historical_daily_reference_not_execution_price
-190892289baf1e61,2026-12-28,osmosis,osmosis-1,indexed_complete,ics20_v1_gross_sent,1408,878,530,287631.581588891100372529409223215520015,,0,historical_daily_reference_not_execution_price
-190892289baf1e61,2026-12-29,osmosis,osmosis-1,indexed_complete,ics20_v1_gross_sent,1457,877,580,161733.008653364124290541637613426500496,,0,historical_daily_reference_not_execution_price
-190892289baf1e61,2026-12-30,osmosis,osmosis-1,indexed_complete,ics20_v1_gross_sent,1638,977,661,165912.245003098906006210247898235320946,,0,historical_daily_reference_not_execution_price
+190892289baf1e61,2026-12-27,osmosis,osmosis-1,indexed_complete,ics20_v1_gross_sent,1256,861,395,194625.338675189535598248061719207890153,,0,historical_daily_reference_not_execution_price
+190892289baf1e61,2026-12-28,osmosis,osmosis-1,indexed_complete,ics20_v1_gross_sent,1408,893,515,291494.410372587491981309556833215520015,,0,historical_daily_reference_not_execution_price
+190892289baf1e61,2026-12-29,osmosis,osmosis-1,indexed_complete,ics20_v1_gross_sent,1457,928,529,163162.770790125067460539969928426500496,,0,historical_daily_reference_not_execution_price
+190892289baf1e61,2026-12-30,osmosis,osmosis-1,indexed_complete,ics20_v1_gross_sent,1638,1122,516,173344.715879104439133966526525215320946,,0,historical_daily_reference_not_execution_price
