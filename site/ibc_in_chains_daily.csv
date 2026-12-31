@@ -219,7 +219,7 @@ a531449b14fe390e,2026-12-23,osmosis,osmosis-1,indexed_complete,ics20_v1_received
 a531449b14fe390e,2026-12-24,osmosis,osmosis-1,indexed_complete,ics20_v1_received_ack_observed,1416,520,26,870,264,256,31546.344168908109786880866826487060388,,receive_transaction_ack_only
 a531449b14fe390e,2026-12-25,osmosis,osmosis-1,indexed_complete,ics20_v1_received_ack_observed,1247,468,14,765,244,224,46939.526691148294785491493830740258183,,receive_transaction_ack_only
 a531449b14fe390e,2026-12-26,osmosis,osmosis-1,indexed_complete,ics20_v1_received_ack_observed,945,340,7,598,158,182,79775.990434653339104152517713319515436,,receive_transaction_ack_only
-a531449b14fe390e,2026-12-27,osmosis,osmosis-1,indexed_complete,ics20_v1_received_ack_observed,1276,554,13,709,244,310,79516.550160995417924978304832481546701,,receive_transaction_ack_only
-a531449b14fe390e,2026-12-28,osmosis,osmosis-1,indexed_complete,ics20_v1_received_ack_observed,1260,534,17,709,226,308,56785.842868670851531554884450153432633,,receive_transaction_ack_only
-a531449b14fe390e,2026-12-29,osmosis,osmosis-1,indexed_complete,ics20_v1_received_ack_observed,1394,566,15,813,288,278,51378.989444903474559447682309348985691,,receive_transaction_ack_only
-a531449b14fe390e,2026-12-30,osmosis,osmosis-1,indexed_complete,ics20_v1_received_ack_observed,1570,741,10,819,379,362,158987.349626177679260858849198651275076,,receive_transaction_ack_only
+a531449b14fe390e,2026-12-27,osmosis,osmosis-1,indexed_complete,ics20_v1_received_ack_observed,1276,554,13,709,275,279,82664.713317858414813563074118481546701,,receive_transaction_ack_only
+a531449b14fe390e,2026-12-28,osmosis,osmosis-1,indexed_complete,ics20_v1_received_ack_observed,1260,534,17,709,272,262,58292.617369069031339616960545153432633,,receive_transaction_ack_only
+a531449b14fe390e,2026-12-29,osmosis,osmosis-1,indexed_complete,ics20_v1_received_ack_observed,1394,566,15,813,364,202,58626.219594689978662769288549348985691,,receive_transaction_ack_only
+a531449b14fe390e,2026-12-30,osmosis,osmosis-1,indexed_complete,ics20_v1_received_ack_observed,1570,741,10,819,475,266,163832.810129712764664588471224371275076,,receive_transaction_ack_only
